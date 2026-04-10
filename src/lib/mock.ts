@@ -17,33 +17,45 @@ export const mockUsers: User[] = [
 
 export interface Empresa {
   id: string
-  nome: string
+  razaoSocial: string
+  nomeFantasia: string
   cnpj: string
-  contato: string
-  status: 'Ativa' | 'Inativa'
+  tipo: 'Cliente' | 'Fornecedor' | 'Laboratório' | 'Transportadora'
+  nivelPreco: '1' | '2' | '3'
+  vendedorId: string
+  status: 'Ativo' | 'Inativo'
 }
 
 export const mockEmpresas: Empresa[] = [
   {
     id: '1',
-    nome: 'Tech Solutions Ltda',
+    razaoSocial: 'Tech Solutions Ltda',
+    nomeFantasia: 'Tech Solutions',
     cnpj: '12.345.678/0001-90',
-    contato: 'Carlos Silva',
-    status: 'Ativa',
+    tipo: 'Cliente',
+    nivelPreco: '1',
+    vendedorId: '2',
+    status: 'Ativo',
   },
   {
     id: '2',
-    nome: 'Indústrias Master',
+    razaoSocial: 'Indústrias Master S.A.',
+    nomeFantasia: 'Indústrias Master',
     cnpj: '98.765.432/0001-10',
-    contato: 'Ana Paula',
-    status: 'Ativa',
+    tipo: 'Fornecedor',
+    nivelPreco: '2',
+    vendedorId: '2',
+    status: 'Ativo',
   },
   {
     id: '3',
-    nome: 'Comércio Global',
+    razaoSocial: 'Comércio Global ME',
+    nomeFantasia: 'Global Store',
     cnpj: '45.678.901/0001-23',
-    contato: 'Roberto Costa',
-    status: 'Inativa',
+    tipo: 'Transportadora',
+    nivelPreco: '3',
+    vendedorId: '1',
+    status: 'Inativo',
   },
 ]
 
