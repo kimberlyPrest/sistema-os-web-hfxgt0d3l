@@ -63,7 +63,10 @@ export interface OS {
   id: string
   empresa: string
   equipamento: string
-  status: 'Aberta' | 'Em Reparo' | 'Aguardando Peça' | 'Concluída'
+  marca?: string
+  modelo?: string
+  numeroSerie?: string
+  status: 'Aberta' | 'Em Reparo' | 'Aguardando Peça' | 'Concluída' | 'Entrada' | 'Finalizada'
   valor: number
   sellerId: string
   dataEntrada: string
@@ -74,6 +77,9 @@ export const mockOS: OS[] = [
     id: 'OS-1001',
     empresa: 'Tech Solutions Ltda',
     equipamento: 'Motor AC 15HP',
+    marca: 'WEG',
+    modelo: 'W22',
+    numeroSerie: '10293847',
     status: 'Aberta',
     valor: 1500,
     sellerId: '2',
@@ -83,6 +89,9 @@ export const mockOS: OS[] = [
     id: 'OS-1002',
     empresa: 'Indústrias Master',
     equipamento: 'Bomba Hidráulica',
+    marca: 'Rexroth',
+    modelo: 'A10VSO',
+    numeroSerie: 'SN-987654',
     status: 'Em Reparo',
     valor: 3200,
     sellerId: '2',
@@ -92,6 +101,9 @@ export const mockOS: OS[] = [
     id: 'OS-1003',
     empresa: 'Comércio Global',
     equipamento: 'Painel de Controle',
+    marca: 'Siemens',
+    modelo: 'S7-1200',
+    numeroSerie: 'S7-123456',
     status: 'Concluída',
     valor: 850,
     sellerId: '1',
@@ -101,6 +113,9 @@ export const mockOS: OS[] = [
     id: 'OS-1004',
     empresa: 'Tech Solutions Ltda',
     equipamento: 'Inversor de Frequência',
+    marca: 'Danfoss',
+    modelo: 'FC-302',
+    numeroSerie: 'DF-112233',
     status: 'Aguardando Peça',
     valor: 4100,
     sellerId: '2',

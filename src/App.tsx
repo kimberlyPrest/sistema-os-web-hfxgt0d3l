@@ -10,6 +10,7 @@ import NotFound from './pages/NotFound'
 import RoleDashboard from './pages/dashboard/RoleDashboard'
 import Empresas from './pages/admin/Empresas'
 import OrdensServico from './pages/shared/OrdensServico'
+import OrdensServicoDetalhes from './pages/shared/OrdensServicoDetalhes'
 import Relatorios from './pages/admin/Relatorios'
 import MeusClientes from './pages/seller/MeusClientes'
 import Custos from './pages/lab/Custos'
@@ -30,6 +31,7 @@ const App = () => (
               <Route path="/dashboard" element={<RoleDashboard />} />
               <Route path="/empresas" element={<Empresas />} />
               <Route path="/os" element={<OrdensServico />} />
+              <Route path="/os/:id" element={<OrdensServicoDetalhes />} />
               <Route path="/relatorios" element={<Relatorios />} />
               <Route path="/clientes" element={<MeusClientes />} />
               <Route path="/custos" element={<Custos />} />
