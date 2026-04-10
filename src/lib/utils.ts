@@ -37,7 +37,8 @@ export function isValidCNPJ(cnpj: string) {
   if (result !== parseInt(digits.charAt(0), 10)) return false
   size = size + 1
   numbers = cnpj.substring(0, size)
-  ;((sum = 0), (pos = size - 7))
+  sum = 0
+  pos = size - 7
   for (let i = size; i >= 1; i--) {
     sum += parseInt(numbers.charAt(size - i), 10) * pos--
     if (pos < 2) pos = 9
